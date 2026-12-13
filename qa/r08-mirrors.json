@@ -1,0 +1,25 @@
+{
+  "schema": "rescene.mirrors.v1",
+  "bytes": 6885485359,
+  "sha256": "caeb9f9f0640642f76636d61548eb394d8d067aebbbec22a4359dfe09769fb0d",
+  "mirrors": [
+    {
+      "encoding": "rsenc001",
+      "parts": [
+        "https://github.com/axinmiku2-arch/rescene-media/releases/download/cosmos360-r08-encrypted-v1/cosmos360-r08.part01.rsenc",
+        "https://github.com/axinmiku2-arch/rescene-media/releases/download/cosmos360-r08-encrypted-v1/cosmos360-r08.part02.rsenc",
+        "https://github.com/axinmiku2-arch/rescene-media/releases/download/cosmos360-r08-encrypted-v1/cosmos360-r08.part03.rsenc",
+        "https://github.com/axinmiku2-arch/rescene-media/releases/download/cosmos360-r08-encrypted-v1/cosmos360-r08.part04.rsenc"
+      ]
+    },
+    {
+      "encoding": "rsenc001",
+      "parts": [
+        "https://pub-dd155be85f944082ad5e9282d55d7fa4.r2.dev/cosmos360-r08-encrypted-v1/cosmos360-r08.part01.rsenc",
+        "https://pub-dd155be85f944082ad5e9282d55d7fa4.r2.dev/cosmos360-r08-encrypted-v1/cosmos360-r08.part02.rsenc",
+        "https://pub-dd155be85f944082ad5e9282d55d7fa4.r2.dev/cosmos360-r08-encrypted-v1/cosmos360-r08.part03.rsenc",
+        "https://pub-dd155be85f944082ad5e9282d55d7fa4.r2.dev/cosmos360-r08-encrypted-v1/cosmos360-r08.part04.rsenc"
+      ]
+    }
+  ]
+}
